@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>VidyaSetu Iframe demo</title>
+
+        <!-- Replace p2p.VidyaSetu.com with YOUR-DOMAIN-NAME -->
+        <script src="https://p2p.VidyaSetu.com/js/iframe.js" defer></script>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                const domain = 'p2p.VidyaSetu.com'; // YOUR-DOMAIN-NAME
+                const options = {
+                    room: 'test',
+                    name: 'VidyaSetu',
+                    avatar: 'https://p2p.VidyaSetu.com/images/VidyaSetu-logo.png',
+                    audio: 0,
+                    video: 0,
+                    screen: 0,
+                    hide: 0,
+                    notify: 0,
+                    duration: 'unlimited', // HH:MM:SS
+                    token: null,
+                    width: '100vw',
+                    height: '100vh',
+                    parentNode: document.querySelector('#meet'),
+                }; // https://docs.VidyaSetu.com/VidyaSetu-p2p/join-room/
+                const api = new IframeApi(domain, options);
+            });
+        </script>
+    </head>
+    <body>
+        <div id="meet"></div>
+    </body>
+</html>
+

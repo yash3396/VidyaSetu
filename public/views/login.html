@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" class="no-js">
+    <head>
+        <!-- Title and Icon -->
+
+        <title id="loginTitle">VidyaSetu - Host Protected login required.</title>
+        <link id="shortcutIcon" rel="shortcut icon" href="../images/logo.svg" />
+        <link id="appleTouchIcon" rel="apple-touch-icon" href="../images/logo.svg" />
+
+        <!-- Meta Information -->
+
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <meta
+            name="description"
+            content="VidyaSetu powered by WebRTC, Real-time Simple Secure Fast video calls, chat and screen sharing capabilities in the browser, from your mobile or desktop."
+        />
+        <meta
+            name="keywords"
+            content="webrtc, self hosted, voip, sip, real-time communications, chat, messaging, meet, webrtc stun, webrtc turn, video meeting, video chat, video conference, multi video chat, multi video conference, peer to peer, p2p, rtc, alternative to, zoom, microsoft teams, google meet, jitsi, meeting"
+        />
+
+        <!-- https://ogp.me -->
+
+        <meta property="og:type" content="{{OG_TYPE}}" />
+        <meta property="og:site_name" content="{{OG_SITE_NAME}}" />
+        <meta property="og:title" content="{{OG_TITLE}}" />
+        <meta property="og:description" content="{{OG_DESCRIPTION}}" />
+        <meta property="og:image" content="{{OG_IMAGE}}" />
+        <meta property="og:url" content="{{OG_URL}}" />
+
+        <!-- StyleSheet -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:400,600" />
+        <link rel="stylesheet" href="../css/landing.css" />
+        <link rel="stylesheet" href="../css/translate.css" />
+
+        <!-- Js scripts -->
+
+        <script async src="../js/stats.js"></script>
+        <script defer src="../js/Brand.js"></script>
+        <script async src="../js/Translate.js"></script>
+
+        <script src="https://unpkg.com/animejs@3.0.1/lib/anime.min.js"></script>
+        <script src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"></script>
+
+        <!-- xss -->
+        <script src="https://cdn.jsdelivr.net/npm/xss/dist/xss.min.js"></script>
+
+        <!-- axios -->
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+        <!-- sweetalert -->
+        <script defer src="https://cdn.jsdelivr.net/npm/sweetalert2@11.4.8"></script>
+    </head>
+    <body class="has-animations">
+        <div id="google_translate_element"></div>
+
+        <div class="body-wrap">
+            <header class="site-header reveal-from-top">
+                <div class="container">
+                    <div class="site-header-inner">
+                        <div class="brand">
+                            <div class="m-0"></div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <main class="site-content mt-32">
+                <section class="hero section illustration-section-01">
+                    <div class="container">
+                        <div class="hero-inner section-inner">
+                            <div class="split-wrap invert-mobile">
+                                <div class="split-item">
+                                    <div class="hero-content split-item-content center-content-mobile">
+                                        <div id="loginForm">
+                                            <br />
+                                            <div class="mb-12">
+                                                <input
+                                                    id="username"
+                                                    class="form-input"
+                                                    type="name"
+                                                    placeholder="Username"
+                                                    maxlength="254"
+                                                    required
+                                                />
+                                            </div>
+                                            <br />
+                                            <div class="mb-12">
+                                                <input
+                                                    id="password"
+                                                    class="form-input"
+                                                    type="password"
+                                                    maxlength="32"
+                                                    placeholder="Password"
+                                                    required
+                                                />
+                                            </div>
+                                            <div class="mt-24 mb-32">
+                                                <button
+                                                    id="loginButton"
+                                                    class="button button-primary button-block pulse"
+                                                >
+                                                    Login
+                                                </button>
+                                            </div>
+                                        </div>
+                                        <!-- Join Room Section hidden -->
+                                        <div id="joinRoomForm" class="mb-12">
+                                            <div class="hero-copy reveal-from-bottom">
+                                                <h1 class="hero-title mt-0">
+                                                    Pick name. <br />
+                                                    Share URL. <br />
+                                                    Start conference.
+                                                </h1>
+                                            </div>
+                                            <br />
+                                            <div class="mb-12">
+                                                <input
+                                                    id="roomName"
+                                                    class="form-input"
+                                                    type="text"
+                                                    placeholder="Enter room name"
+                                                    maxlength="32"
+                                                    required
+                                                />
+                                            </div>
+                                            <div class="mt-24 mb-32">
+                                                <div class="button-group">
+                                                    <button
+                                                        id="randomRoomButton"
+                                                        class="button button-primary"
+                                                        title="Random room"
+                                                    >
+                                                        <i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i>
+                                                    </button>
+                                                    <button id="joinSelectRoomButton" class="button button-primary">
+                                                        JOIN ROOM
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </main></div><script defer src="../js/utils.js"></script>
+        <script defer src="../js/login.js"></script>
+        <script defer src="../js/brand.js"></script>
+        <script defer src="../js/landing.js"></script>
+        <script async defer src="https://buttons.github.io/buttons.js"></script>
+    </body>
+</html>
+
+
